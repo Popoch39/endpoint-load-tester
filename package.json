@@ -1,0 +1,19 @@
+{
+  "name": "endpoint-load-tester",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/yargs": "^17.0.34"
+  },
+  "bin": {
+    "load": "./index.ts"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
